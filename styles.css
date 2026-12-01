@@ -78,6 +78,8 @@ main > .container:not(.hero), main > div > .container { margin-top: 1rem; }
 .panel-body li { position: relative; padding: .92rem .2rem .92rem 1.25rem; border-bottom: 1px solid #edf1f4; }
 .panel-body li:last-child { border-bottom: 0; }
 .panel-body li::before { content: ""; position: absolute; left: 0; top: 1.62rem; width: 5px; height: 5px; background: var(--accent); border-radius: 50%; }
+.panel-body .pub-note { margin: 0 0 1rem; color: var(--muted); font-size: .82rem; }
+.pub-note sup { font-size: .8em; line-height: 0; }
 i, em { color: #405064; }
 .footer { display: flex; justify-content: space-between; gap: 1rem; margin-top: 5rem; padding: 2rem 0; color: var(--muted); border-top: 1px solid var(--line); font-size: .84rem; }
 .footer a { text-decoration: none; font-weight: 700; }
@@ -110,8 +112,9 @@ i, em { color: #405064; }
 .selected-work .paper-content{min-width:0}
 .selected-work article+article{border-top:2px solid #b8c7db}
 .selected-work .authors{margin:0 0 5px;color:#607087;font-size:14px}
-.selected-work h3{font-size:18px;line-height:1.5;font-weight:650;margin:0 0 6px;color:#15243a}
+.selected-work h3{font-size:18px;line-height:1.5;font-weight:400;margin:0 0 6px;color:#15243a}
 .selected-work .venue{margin:0;font-size:14px;color:#607087}
+.selected-work .pub-note{margin:0 0 12px;color:#607087;font-size:13px}
 .selected-work .press{margin-top:12px}
 .selected-work .label{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#607087;margin-bottom:6px}
 .selected-work .press-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
